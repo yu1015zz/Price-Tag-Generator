@@ -52,3 +52,6 @@ Logo 自适应：按 bar 高度 0.85 等比缩放，超宽按宽度反推
 智能 DPI：预览用 120 DPI 提速，导出用 300 DPI 印刷
 超长备注自动换行：按文字宽度像素测量，greedy 字符换行
 错误容错：Excel 解析失败、字体缺失、Logo 路径失效等都有 toast 提示
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ed68d3e0-29e1-45ca-b19d-211b40fd313d" />
+
